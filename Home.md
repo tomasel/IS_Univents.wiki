@@ -1,0 +1,11 @@
+Welcome to the IS_Univents wiki!
+
+
+|  user story    |   needed   |   importance   |   estimate   |  who | status |
+| ---- | ---- | ---- | ---- | ---- |---|
+|  logout    |   API , Database utenti   |   10   |  3    |  |  0%
+|   login   |   API , Database utenti   |   15   |   3   ||0%
+|   visiona evento   |   API, Database, some data   |   17   |  6    ||0%
+|   visualizza eventi esterni   |   API, Database eventi, some data   |  20    |   6   ||0%
+| visualizza eventi interni | API, Database università, some data | 25| 5||0%
+|Crea evento|API, Database eventi, some data| 30 |5||0%
