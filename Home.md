@@ -1,8 +1,19 @@
 Welcome to the IS_Univents wiki!
 
+## General
 
-### SPRINT 1
-|  user story    |   needed   |   importance   |   estimate   |  who | status |
+|Necessity |Services|
+|--|--|
+|Database | MongoDB|
+|Backend | Node.js|
+|Frontend | Figma|
+|API|Postman|
+
+
+
+
+# SPRINT 1
+|  User story    |   Needed   |   Importance   |   Estimate   |  Who | Status |
 | ---- | ---- | ---- | ---- | ---- |---|
 |  logout    |   API , Database utenti   |   10   |  3    |  |  0%
 |   login   |   API , Database utenti   |   15   |   3   ||0%
