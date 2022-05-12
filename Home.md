@@ -8,7 +8,7 @@ Welcome to the IS_Univents wiki!
 |Backend | Node.js|
 |Frontend | Figma|
 |API|Postman|
-|Deploymnet| Heroku|
+|Deployment| Heroku|
 
 
 
