@@ -19,7 +19,7 @@ Lorem Ipsum dolorem
 |html|||
 |├──────|->file html per l'interfaccia utente||
 |api|||
-|├──────|->file delle api|?non ancora sicura di metterle qui|
+|├──────|->file delle api|? non ancora sicura di metterle qui|
 
 
 ### Using
