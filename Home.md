@@ -8,25 +8,18 @@ Lorem Ipsum dolorem
 ### Nested folder
 ```bash
 IS_Univents
-|--diagram
-|--documents
-├───mockups
+├─── documentation
+|    ├── diagram
+|    ├── documents
+|    └── mockups
+├─── javascript
+|    ├── application.js. -> parte che gestisce l'applicazione
+|    └── alto
+├─── html
+|    └── file interfaccia utente
+└─── API
+     └── ?? 
 ```
-
-
-|IS_Univents|||
-|--|--|--|
-|documentation| | |
-|├──────|-> diagram||
-|├──────|-> documents||
-|├──────|->mockups||
-|javascript||
-|├──────|->application.js| qui ci sarà la parte principale di javascript
-|├──────|->file secondari javascript||
-|html|||
-|├──────|->file html per l'interfaccia utente||
-|api|||
-|├──────|->file delle api|? non ancora sicura di metterle qui|
 
 
 ### Using
