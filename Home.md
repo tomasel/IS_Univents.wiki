@@ -6,6 +6,13 @@ Welcome to the IS_Univents wiki!
 Lorem Ipsum dolorem
 
 ### Nested folder
+```bash
+IS_Univents
+|--diagram
+|--documents
+|--mockups
+```
+
 
 |IS_Univents|||
 |--|--|--|
