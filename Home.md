@@ -10,7 +10,7 @@ Lorem Ipsum dolorem
 IS_Univents
 |--diagram
 |--documents
-|--mockups
+├───mockups
 ```
 
 
