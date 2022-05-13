@@ -3,7 +3,7 @@ Welcome to the IS_Univents wiki!
 # General
 
 ### Done
-Lorem Ipsum dolore
+Lorem Ipsum dolorem
 
 ### Nested folder
 
