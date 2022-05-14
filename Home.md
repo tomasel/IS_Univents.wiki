@@ -8,17 +8,28 @@ Lorem Ipsum dolorem
 ### Nested folder
 ```bash
 IS_Univents
-├─── documentation
-|    ├── diagram
-|    ├── documents
-|    └── mockups
-├─── javascript
-|    ├── application.js. -> parte che gestisce l'applicazione
-|    └── alto
-├─── html
-|    └── file interfaccia utente
-└─── API
-     └── ?? 
+.
+├── README.md
+├── app.js
+├── bin
+│   └── www
+├── documentation
+│   ├── diagrams
+│   ├── document
+│   └── mockups
+├── node_modules
+├── package-lock.json
+├── package.json
+├── public
+│   ├── images
+│   ├── javascripts
+│   └── stylesheets
+├── routes
+│   ├── index.js
+│   └── users.js
+└── views
+    ├── error.ejs
+    └── index.ejs
 ```
 
 
