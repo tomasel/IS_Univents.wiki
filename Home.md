@@ -8,7 +8,6 @@ Lorem Ipsum dolorem
 ### Nested folder
 ```bash
 IS_Univents
-.
 ├── README.md
 ├── app.js
 ├── bin
