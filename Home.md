@@ -37,8 +37,9 @@ IS_Univents
 |Necessity |Services|
 |--|--|
 |Database | MongoDB|
-|Backend | Node.js|
-|Frontend | Figma|
+|Engine| Node.js|
+|Framework| Express|
+|Frontend | ?|
 |API|Postman|
 |Deployment| Heroku|
 
