@@ -61,6 +61,7 @@ IS_Univents
 /api/v1/eventi  
 
 GET ->  restituisce un array della struttura (id, titolo) di tutti gli eventi presenti nel database (errore sulla funzione map, work in progress)
+
 POST ->  inserire un evento nel database
 
 /api/v1/eventi/:id 
