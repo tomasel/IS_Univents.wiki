@@ -55,3 +55,16 @@ IS_Univents
 |   visualizza eventi esterni   |   API, Database eventi, some data, page view   |  20    |   6   |RED-PAND4|15%
 | visualizza eventi interni | API, Database università, some data, page view | 25| 5|RED-PAND4|15%
 |Crea evento|API, Database eventi, some data, page view| 30 |5||0%
+
+
+# API v1
+/api/v1/eventi  
+
+GET ->  restituisce un array della struttura (id, titolo) di tutti gli eventi presenti nel database (errore sulla funzione map, work in progress)
+POST ->  inserire un evento nel database
+
+/api/v1/eventi/:id 
+
+GET ->  restituisce le informazioni relative all'evento passato
+
+DELETE -> cancella l'evento dal database
