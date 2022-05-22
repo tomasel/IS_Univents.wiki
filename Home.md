@@ -11,7 +11,6 @@ IS_Univents
 ├── README.md
 ├── app.js
 ├── bin
-│   └── www
 ├── documentation
 │   ├── diagrams
 │   ├── document
@@ -19,16 +18,51 @@ IS_Univents
 ├── node_modules
 ├── package-lock.json
 ├── package.json
+├── password.txt
 ├── public
 │   ├── images
+│   │   ├── favicon.ico
+│   │   ├── sigillo_universita
+│   │   └── univents_logo
 │   ├── javascripts
+│   │   ├── authentication.js
+│   │   └── login.js
+│   ├── models
+│   │   ├── evento.js
+│   │   └── utente.js
 │   └── stylesheets
+│       └── style.css
 ├── routes
-│   ├── index.js
-│   └── users.js
+│   ├── comunita_studenti.js
+│   ├── eventi.js
+│   ├── home.js
+│   ├── impostazioni.js
+│   ├── login.js
+│   ├── site.js
+│   └── universita.js
 └── views
+    ├── comunita_studenti
+    │   ├── crea_evento.ejs
+    │   ├── creazione_accettata.ejs
+    │   ├── creazione_rifiutata_undefined.ejs
+    │   ├── creazione_rifiutata_vietato.ejs
+    │   ├── index.ejs
+    │   ├── parole_vietate.txt
+    │   └── visualizza_evento.ejs
     ├── error.ejs
-    └── index.ejs
+    ├── favicon.ico
+    ├── footer.ejs
+    ├── header.ejs
+    ├── home
+    │   └── index.ejs
+    ├── impostazioni
+    │   └── index.ejs
+    ├── index.ejs
+    ├── login
+    │   └── index.ejs
+    └── universita
+        ├── edificio.ejs
+        └── index.ejs
 ```
 
 
