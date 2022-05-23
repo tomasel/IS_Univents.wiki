@@ -85,7 +85,7 @@ IS_Univents
 | ---- | ---- | ---- | ---- | ---- |---|
 |  logout    |   API , Database utenti, page view   |   10   |  3    |  |  0%
 |   login   |   API , Database utenti  |   15   |   3   |RED-PAND4|15%
-|   visiona evento   |   API, Database, some data, page view   |   17   |  6    |DAVIPASE|70%
+|   visiona evento   |   API, Database, some data, page view   |   17   |  6    |DAVIPASE|100%
 |   visualizza eventi esterni   |   API, Database eventi, some data, page view   |  20    |   6   |RED-PAND4|15%
 | visualizza eventi interni | API, Database università, some data, page view | 25| 5|RED-PAND4|15%
 |Crea evento|API, Database eventi, some data, page view| 30 |5|DAVIPASE|70%
