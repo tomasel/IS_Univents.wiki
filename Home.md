@@ -98,8 +98,14 @@ GET ->  restituisce un array della struttura (id, titolo) di tutti gli eventi pr
 
 POST ->  inserire un evento nel database
 
+/api/v1/eventi/:
+
+PUT ->
+
 /api/v1/eventi/:id?userId=<> 
 
 GET ->  restituisce le informazioni relative all'evento passato
 
 DELETE -> cancella l'evento dal database
+
+
