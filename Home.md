@@ -98,9 +98,17 @@ GET ->  restituisce un array della struttura (id, titolo) di tutti gli eventi pr
 
 POST ->  inserire un evento nel database
 
-/api/v1/eventi/:
+/api/v1/eventi/:id
 
-PUT ->
+GET -> restituire l'evento passato
+
+/api/v1/eventi/:filter_title
+
+PUT ->restituisce tutti gli eventi con quel titolo
+
+/api/v1/eventi/data/:filter_date
+
+PUT ->restituisce tutti gli eventi in quel giorno
 
 /api/v1/eventi/:id?userId=<> 
 
