@@ -102,7 +102,7 @@ POST ->  inserire un evento nel database
 
 GET -> restituire l'evento passato
 
-/api/v1/eventi/:filter_title
+/api/v1/eventi/titolo/:filter_title
 
 PUT ->restituisce tutti gli eventi con quel titolo
 
