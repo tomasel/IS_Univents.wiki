@@ -1,4 +1,7 @@
 # SPRINT 1
+
+Per ulteriori informazioni fare riferimento al documento 'tomasel/IS_Univents/documentation/document/Progetto_IS_UNiVENTS_5.pdf'
+
 |  User story    |   Needed   |   Importance   |   Estimate   |  Who | Status |
 | ---- | ---- | ---- | ---- | ---- |---|
 |  logout    |   API , Database utenti, page view   |   10   |  3    |  |  0%
