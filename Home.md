@@ -33,15 +33,13 @@ IS_Univents
 │   │   ├── favicon.ico
 │   │   ├── sigillo_universita
 │   │   └── univents_logo
-│   ├── javascripts
-│   │   ├── authentication.js
-│   │   └── login.js
 │   ├── models
 │   │   ├── evento.js
 │   │   └── utente.js
 │   └── stylesheets
 │       └── style.css
 ├── routes
+│   ├── authentication.js
 │   ├── comunita_studenti.js
 │   ├── eventi.js
 │   ├── home.js
@@ -68,6 +66,7 @@ IS_Univents
     │   └── index.ejs
     ├── index.ejs
     ├── login
+    │   ├── noauth.ejs
     │   └── index.ejs
     └── universita
         ├── edificio.ejs
